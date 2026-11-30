@@ -382,7 +382,7 @@
                 <p
                   class="mt-3 text-sm font-semibold tracking-[0.1em] text-[#008BCB]"
                 >
-                  M.PHIL. (NIMHANS) | (PH.D.)
+                  M.PHIL. (NIMHANS) | (PhD)
                 </p>
 
                 <div class="mt-7 h-px w-16 bg-[#FFB600]"></div>
@@ -443,7 +443,7 @@
                 <p
                   class="mt-3 text-sm font-semibold tracking-[0.1em] text-[#008BCB]"
                 >
-                  PSYCHIATRIC SOCIAL WORKER | MSW | (PH.D.)
+                  PSYCHIATRIC SOCIAL WORKER | MSW | (PhD)
                 </p>
 
                 <span

@@ -237,7 +237,7 @@
 
           <div class="overflow-hidden rounded-3xl shadow-lg">
             <img
-              src="https://strapi-bucket-cdc.s3.ap-south-1.amazonaws.com/4_511e659b94.jpg"
+              src="https://www.drrajeshwariganesh.com/images/developmental-assessment.webp"
               alt="Male child therapist working with a young child"
               class="h-72 w-full object-cover sm:h-96"
               loading="lazy"
@@ -294,7 +294,7 @@
         <div class="mt-8 grid gap-6 md:grid-cols-2">
           <div class="overflow-hidden rounded-3xl bg-[#eaf0fb]">
             <img
-              src="https://www.whis.edu.in/smc/image-basket/Remedial-Teaching--The-Recharge-Center-1724132083.jpg"
+              src="https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D768%2Ch%3D479%2Cfit%3Dcrop/MVNkISAPXnFqY8Ld/an_image_of_an_indian_child_age_7_sitting_at_a_des_c4da81adc8-Q9zriCVPNAF3Bh2d.jpeg"
               alt="Psychological assessment and testing"
               class="h-64 w-full object-cover"
               loading="lazy"
@@ -535,7 +535,7 @@ const concernTopics = [
     description:
       "Understanding excessive worry, fear, panic symptoms and developing healthy coping strategies.",
     image:
-      "https://saanthwana.com/saanthwana-counselling-healing-center-hyderabad/saanthwana-counselling-healing-center-hyderabad.png",
+      "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D768%2Ch%3D763%2Cfit%3Dcrop/GBbcsMQY4DKN91rn/613dc791-4d2e-4a99-baf4-86bbd092b5aa-5PWeN84vEweU0XrB.png",
   },
   {
     category: "THOUGHTS & BEHAVIOURS",
@@ -559,7 +559,7 @@ const concernTopics = [
     description:
       "Support for low mood, stress, self-esteem and emotional adjustment.",
     image:
-      "https://images.pexels.com/photos/1930523/pexels-photo-1930523.jpeg?cs=srgb&dl=pexels-ana-bregantin-892791-1930523.jpg&fm=jpg",
+      "https://ik.imagekit.io/fuqno751c/holotropic-breathwork/WhatsApp-Image-2025-05-14-at-6.45.31-PM.jpeg?updatedAt=1759491557380",
   },
   {
     category: "BEHAVIOURAL HEALTH",
@@ -586,7 +586,7 @@ const therapyTopics = [
     description:
       "Identifying unhelpful thoughts and behaviours and developing healthier thinking patterns.",
     image:
-      "https://fostercdchyderabad.com/assets/img/services/cognitive-behavioural-therapy-02.png",
+      "https://www.manipalhospitals.com/mangalore/uploads/specialities/content_photo/psychology-hospital-in-mangalore.jpeg",
   },
   {
     title: "Mindfulness Therapy",
@@ -597,8 +597,8 @@ const therapyTopics = [
   {
     title: "Relaxation Exercises",
     description:
-      "Breathing exercises, grounding techniques and muscle relaxation for stress management.",
-    image: "https://images.pexels.com/photos/4056723/pexels-photo-4056723.jpeg",
+      "Breathing exercises and grounding techniques to support calm and stress management.",
+    image: "/images/jpmr-technique.jpg",
   },
   {
     title: "Counselling & Psychotherapy",
@@ -612,8 +612,7 @@ const therapyTopics = [
 
 const childSupportTopics = [
   {
-    image:
-      "https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D768%2Ch%3D479%2Cfit%3Dcrop/MVNkISAPXnFqY8Ld/an_image_of_an_indian_child_age_7_sitting_at_a_des_c4da81adc8-Q9zriCVPNAF3Bh2d.jpeg",
+    image: "/images/iq-cognitive-assessment.png",
     title: "IQ Tests & Cognitive Assessment",
     description:
       "Assessment of intellectual abilities and cognitive functioning using appropriate standardised tools.",

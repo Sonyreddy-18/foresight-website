@@ -52,23 +52,23 @@
 
           <div class="mt-10 grid max-w-2xl grid-cols-3 gap-3">
             <div class="rounded-2xl border border-white/15 bg-white/10 p-4">
-              <span class="font-serif text-3xl font-semibold text-[#FFB600]"
-                >01</span
-              >
+              <span class="font-serif text-3xl font-semibold text-[#FFB600]">
+                01
+              </span>
               <p class="mt-1 text-xs text-white/80">Understand</p>
             </div>
 
             <div class="rounded-2xl border border-white/15 bg-white/10 p-4">
-              <span class="font-serif text-3xl font-semibold text-[#7DE0F5]"
-                >02</span
-              >
+              <span class="font-serif text-3xl font-semibold text-[#7DE0F5]">
+                02
+              </span>
               <p class="mt-1 text-xs text-white/80">Assess</p>
             </div>
 
             <div class="rounded-2xl border border-white/15 bg-white/10 p-4">
-              <span class="font-serif text-3xl font-semibold text-[#D7D5FF]"
-                >03</span
-              >
+              <span class="font-serif text-3xl font-semibold text-[#D7D5FF]">
+                03
+              </span>
               <p class="mt-1 text-xs text-white/80">Support</p>
             </div>
           </div>
@@ -292,10 +292,11 @@
         </p>
 
         <div class="mt-8 grid gap-6 md:grid-cols-2">
+          <!-- IQ & COGNITIVE TESTING -->
           <div class="overflow-hidden rounded-3xl bg-[#eaf0fb]">
             <img
-              src="https://assets.zyrosite.com/cdn-cgi/image/format%3Dauto%2Cw%3D768%2Ch%3D479%2Cfit%3Dcrop/MVNkISAPXnFqY8Ld/an_image_of_an_indian_child_age_7_sitting_at_a_des_c4da81adc8-Q9zriCVPNAF3Bh2d.jpeg"
-              alt="Psychological assessment and testing"
+              src="/images/iq-cognitive-male-assessment.png"
+              alt="Child participating in a cognitive assessment"
               class="h-64 w-full object-cover"
               loading="lazy"
             />
@@ -312,6 +313,7 @@
             </div>
           </div>
 
+          <!-- LEARNING & DEVELOPMENTAL ASSESSMENT -->
           <div class="overflow-hidden rounded-3xl bg-[#eaf0fb]">
             <img
               src="https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg"

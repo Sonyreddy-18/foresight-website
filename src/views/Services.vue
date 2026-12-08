@@ -52,23 +52,23 @@
 
           <div class="mt-10 grid max-w-2xl grid-cols-3 gap-3">
             <div class="rounded-2xl border border-white/15 bg-white/10 p-4">
-              <span class="font-serif text-3xl font-semibold text-[#FFB600]">
-                01
-              </span>
+              <span class="font-serif text-3xl font-semibold text-[#FFB600]"
+                >01</span
+              >
               <p class="mt-1 text-xs text-white/80">Understand</p>
             </div>
 
             <div class="rounded-2xl border border-white/15 bg-white/10 p-4">
-              <span class="font-serif text-3xl font-semibold text-[#7DE0F5]">
-                02
-              </span>
+              <span class="font-serif text-3xl font-semibold text-[#7DE0F5]"
+                >02</span
+              >
               <p class="mt-1 text-xs text-white/80">Assess</p>
             </div>
 
             <div class="rounded-2xl border border-white/15 bg-white/10 p-4">
-              <span class="font-serif text-3xl font-semibold text-[#D7D5FF]">
-                03
-              </span>
+              <span class="font-serif text-3xl font-semibold text-[#D7D5FF]"
+                >03</span
+              >
               <p class="mt-1 text-xs text-white/80">Support</p>
             </div>
           </div>
@@ -111,7 +111,7 @@
       </div>
     </section>
 
-    <!-- OUR SERIES: MENTAL HEALTH CONCERNS -->
+    <!-- OUR SERIES -->
     <section id="our-series" class="bg-white px-6 py-16 sm:px-10 lg:px-16">
       <div class="mx-auto max-w-[1400px]">
         <p class="text-xs font-bold tracking-[0.25em] text-[#008BCB]">
@@ -130,11 +130,13 @@
           appropriate professional support.
         </p>
 
-        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- SIX COLUMN GRID: LAST TWO CARDS FILL THE ROW -->
+        <div class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-6">
           <article
-            v-for="topic in concernTopics"
+            v-for="(topic, index) in concernTopics"
             :key="topic.title"
-            class="group overflow-hidden rounded-3xl border border-[#dfe6ef] bg-[#f8fbff] transition hover:-translate-y-1 hover:shadow-xl"
+            :class="index >= 6 ? 'lg:col-span-3' : 'lg:col-span-2'"
+            class="group overflow-hidden rounded-3xl border border-[#dfe6ef] bg-[#f8fbff] transition duration-300 hover:-translate-y-1 hover:shadow-xl"
           >
             <div class="overflow-hidden">
               <img
@@ -182,22 +184,24 @@
           to individual needs and professional assessment.
         </p>
 
-        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- SIX COLUMN GRID: FIVE CARDS BALANCED -->
+        <div class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-6">
           <article
-            v-for="therapy in therapyTopics"
+            v-for="(therapy, index) in therapyTopics"
             :key="therapy.title"
-            class="group overflow-hidden rounded-3xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
+            :class="index >= 3 ? 'lg:col-span-3' : 'lg:col-span-2'"
+            class="group overflow-hidden rounded-3xl bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl"
           >
             <div class="overflow-hidden">
               <img
                 :src="therapy.image"
                 :alt="therapy.title"
-                class="h-48 w-full object-cover transition duration-500 group-hover:scale-105"
+                class="h-52 w-full object-cover transition duration-500 group-hover:scale-105"
                 loading="lazy"
               />
             </div>
 
-            <div class="p-5">
+            <div class="p-6">
               <h3 class="font-serif text-xl font-semibold text-[#293487]">
                 {{ therapy.title }}
               </h3>
@@ -211,7 +215,7 @@
       </div>
     </section>
 
-    <!-- CHILD PSYCHOLOGY AND SCHOOL PROBLEMS -->
+    <!-- CHILD PSYCHOLOGY -->
     <section
       class="bg-gradient-to-br from-[#d9f4ff] via-[#e8ebff] to-[#fff0c4] px-6 py-16 sm:px-10 lg:px-16"
     >
@@ -238,7 +242,7 @@
           <div class="overflow-hidden rounded-3xl shadow-lg">
             <img
               src="https://www.drrajeshwariganesh.com/images/developmental-assessment.webp"
-              alt="Male child therapist working with a young child"
+              alt="Child participating in a developmental assessment"
               class="h-72 w-full object-cover sm:h-96"
               loading="lazy"
             />
@@ -292,7 +296,6 @@
         </p>
 
         <div class="mt-8 grid gap-6 md:grid-cols-2">
-          <!-- IQ & COGNITIVE TESTING -->
           <div class="overflow-hidden rounded-3xl bg-[#eaf0fb]">
             <img
               src="/images/iq-cognitive-male-assessment.png"
@@ -313,7 +316,6 @@
             </div>
           </div>
 
-          <!-- LEARNING & DEVELOPMENTAL ASSESSMENT -->
           <div class="overflow-hidden rounded-3xl bg-[#eaf0fb]">
             <img
               src="https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg"
@@ -474,13 +476,25 @@ const services = [
     key: "relationship",
     id: "relationship-support",
     category: "RELATIONSHIPS",
-    title: "Couple & Relationship Counselling",
+    title: "Couple / Marital / Relationship Counselling",
     short: "Support for communication and relationship patterns.",
     description:
       "A structured space to understand relationship patterns and develop healthier communication.",
     details:
       "Sessions may focus on communication, conflict resolution, emotional connection, expectations and relationship adjustment.",
     cardClass: "border-[#f3d98d] bg-gradient-to-r from-white to-[#fff4d4]",
+  },
+  {
+    key: "depression",
+    id: "depression-support",
+    category: "EMOTIONAL WELLBEING",
+    title: "Depression",
+    short: "Psychological support for low mood and emotional difficulties.",
+    description:
+      "Support to understand depression and its impact on emotional wellbeing and everyday functioning.",
+    details:
+      "Support may include assessment, psychoeducation and appropriate evidence-informed psychological interventions, guided by individual needs.",
+    cardClass: "border-[#c9d4fa] bg-gradient-to-r from-white to-[#e8ebff]",
   },
   {
     key: "young-people",
@@ -578,6 +592,22 @@ const concernTopics = [
     image:
       "https://framerusercontent.com/images/6aPrkDZPRV4hHogFhZDa8ENBqI.png?height=1024&width=1024",
   },
+  {
+    category: "RELATIONSHIPS & FAMILY",
+    title: "Couple / Marital / Relationship Counselling",
+    description:
+      "Support for partners to improve communication, understand relationship patterns and work through concerns together.",
+    image:
+      "https://themindfulcounselling.com/assets/pre-marriage-counselling-services-EsLb1i1-.png",
+  },
+  {
+    category: "MOOD & EMOTIONAL WELLBEING",
+    title: "Depression",
+    description:
+      "A supportive space to understand persistent low mood and its impact on everyday life, with care shaped around individual needs.",
+    image:
+      "https://static.wixstatic.com/media/1853b7_f897d57548b94b8997c26219a378555f~mv2.png/v1/fill/w_640%2Ch_404%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/1853b7_f897d57548b94b8997c26219a378555f~mv2.png",
+  },
 ];
 
 // TYPES OF THERAPIES
@@ -603,10 +633,10 @@ const therapyTopics = [
     image: "/images/jpmr-technique.jpg",
   },
   {
-    title: "Counselling & Psychotherapy",
+    title: "Acceptance and Commitment Therapy (ACT)",
     description:
-      "A supportive environment to explore concerns and develop effective coping skills.",
-    image: "https://images.pexels.com/photos/5699431/pexels-photo-5699431.jpeg",
+      "Building psychological flexibility by making room for difficult thoughts and feelings while taking meaningful, values-guided steps.",
+    image: "https://www.entora.in/images/internship/mentoring.png",
   },
 ];
 
